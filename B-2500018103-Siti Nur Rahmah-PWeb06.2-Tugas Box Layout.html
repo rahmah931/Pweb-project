@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Box Layout</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+}
+
+.header {
+  background-color: #c37ef4;
+  padding: 30px;
+  text-align: center;
+  font-size: 28px;
+  color: white;
+  font-family: "Comic Sans MS", cursive;
+}
+
+.column {
+  float: left;
+  padding: 20px;
+  height: 400px;
+}
+
+.column.side {
+  width: 25%;
+  background-color: #d9c2ff;
+  text-align: center;
+}
+
+.column.middle {
+  width: 50%;
+  background-color: #ffffff;
+  text-align: justify;
+  padding: 25px;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.column.side img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-top: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.footer {
+  background-color: #c37ef4;
+  padding: 15px;
+  text-align: center;
+  color: white;
+  font-size: 18px;
+}
+
+@media (max-width: 600px) {
+  .column.side,
+  .column.middle {
+    width: 100%;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <h1>Hallo Semuaaa</h1>
+  <p>Selamat Datang di Web</p>
+</div>
+
+<div class="row">
+
+  <!-- KOLOM KIRI -->
+  <div class="column side">
+
+    <img src="colom kiri.jpg" alt="gambar kiri">
+
+  </div>
+
+  <!-- KOLOM TENGAH -->
+  <div class="column middle">
+
+    <h2>Kota Kecil dan Bilik Telepon</h2>
+
+
+<p>
+Di sebuah kota kecil yang selalu diselimuti cahaya ungu senja, berdiri sebuah bilik telepon tua di sudut jalan. 
+Meski zaman sudah modern, bilik telepon itu tidak pernah dipindahkan karena menjadi simbol kenangan bagi warga kota.
+Ada seekor kucing putih bernama Mimo yang suka duduk di dekat bilik telepon tua. 
+Setiap malam, Mimo memandangi lampu kota sambil mendengar suara hujan yang turun perlahan.
+</p>
+
+<p>
+Suatu hari, telepon itu tiba-tiba berdering. 
+Mimo terkejut lalu mendekat dengan penasaran, seolah ada seseorang yang ingin menjadi temannya di malam yang sepi.
+</p>
+
+  </div>
+
+  <!-- KOLOM KANAN -->
+  <div class="column side">
+
+    <img src="colom kanan.jpg" alt="gambar kanan">
+
+  </div>
+
+</div>
+
+<div class="footer">
+  <p><b>Thank's Guys</b></p>
+</div>
+
+</body>
+</html>
