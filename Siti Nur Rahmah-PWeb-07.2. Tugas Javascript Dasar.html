@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Program Konversi Nilai Angka ke Nilai Huruf</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        .box{
+            width: 350px;
+            margin: auto;
+            padding: 20px;
+            border: 2px solid #ff70cb;
+            border-radius: 10px;
+            background-color: rgb(252, 170, 211);
+        }
+
+        h2{
+            color: rgb(255, 5, 117);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+
+        <h2>Hasil Konversi Nilai</h2>
+
+        <script>
+
+            // Input nilai
+            var nilai = prompt("Masukkan Nilai Angka (0 - 100) :");
+
+            var huruf;
+
+            // Konversi nilai
+            if (nilai >= 80 && nilai <= 100) {
+                huruf = "A";
+            }
+
+            else if (nilai >= 65 && nilai <= 79) {
+                huruf = "B";
+            }
+
+            else if (nilai >= 40 && nilai <= 64) {
+                huruf = "C";
+            }
+
+            else if (nilai >= 21 && nilai <= 39) {
+                huruf = "D";
+            }
+
+            else if (nilai >= 0 && nilai <= 20) {
+                huruf = "E";
+            }
+
+            else {
+                huruf = "Nilai tidak valid";
+            }
+
+            // Output hasil
+            document.write("<p><b>Nilai Angka :</b> " + nilai + "</p>");
+            document.write("<p><b>Nilai Huruf :</b> " + huruf + "</p>");
+
+        </script>
+
+    </div>
+
+</body>
+</html>
